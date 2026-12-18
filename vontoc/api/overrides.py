@@ -206,10 +206,11 @@ class VONTOCSalesInvoice(SalesInvoice):
 			]
 		)
 
-class VONTOCDeliveryNote(DeliveryNote):
-	def on_submit(self):
-		super().on_submit()
-		check_allow_shipment(self)
+#暂时不验证发货单
+#class VONTOCDeliveryNote(DeliveryNote):
+	#def on_submit(self):
+	#	super().on_submit()
+	#	check_allow_shipment(self)
 
 class VONTOCSalesOrder(SalesOrder):
 	def on_submit(self):
