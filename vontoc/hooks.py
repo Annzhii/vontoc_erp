@@ -162,7 +162,7 @@ override_doctype_class = {
     "Sales Order": "vontoc.api.overrides.VONTOCSalesOrder",
     "Sales Invoice": "vontoc.api.overrides.VONTOCSalesInvoice",
     "Purchase Invoice": "vontoc.api.overrides.VONTOCPurchaseInvoice",
-    "Delivery Note": "vontoc.api.overrides.VONTOCDeliveryNote",
+    #"Delivery Note": "vontoc.api.overrides.VONTOCDeliveryNote",
     "Material Request": "vontoc.api.overrides.VONTOCMaterialRequest", 
     "Subcontracting Receipt": "vontoc.api.overrides.VONTOCSubcontractingReceipt",
     "Subcontracting Order": "vontoc.api.overrides.VONTOCSubcontractingOrder",
