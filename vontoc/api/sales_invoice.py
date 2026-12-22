@@ -31,14 +31,14 @@ def sync_sales_invoice_to_delivery_note(self):
         # 新增或更新
         if matched_row:
             if matched_row.allocated_amount != si_map[dn_name]:
-                if dn.custom_verified == 1:
-                    frappe.throw(
-                        f"Delivery Note {dn.name} 已被审核，不能修改关联的 Sales Invoice {self.name}"
-                    )
-                if dn.docstatus == 1:
-                    frappe.throw(
-                        f"Delivery Note {dn.name} 已提交，不能修改关联的 Sales Invoice {self.name}"
-                    )
+                #if dn.custom_verified == 1:
+                #    frappe.throw(
+                #        f"Delivery Note {dn.name} 已被审核，不能修改关联的 Sales Invoice {self.name}"
+                #    )
+                #if dn.docstatus == 1:
+                #    frappe.throw(
+                #        f"Delivery Note {dn.name} 已提交，不能修改关联的 Sales Invoice {self.name}"
+                #    )
                 matched_row.allocated_amount = si_map[dn_name]
         else:
             dn.append("custom_details", {
