@@ -63,14 +63,14 @@ def sync_sales_invoice_to_delivery_note(self):
     for row in orphan_rows:
         if row.dn_name not in si_map:
             dn = frappe.get_doc("Delivery Note", row.dn_name)
-            if dn.custom_verified == 1:
-                frappe.throw(
-                    f"Delivery Note {dn.name} 已被审核，不能移除关联的 Sales Invoice {self.name}"
-                )
-            if dn.docstatus == 1:
-                frappe.throw(
-                    f"Delivery Note {dn.name} 已提交，不能移除关联的 Sales Invoice {self.name}"
-                )
+            #if dn.custom_verified == 1:
+            #    frappe.throw(
+            #        f"Delivery Note {dn.name} 已被审核，不能移除关联的 Sales Invoice {self.name}"
+            #    )
+            #if dn.docstatus == 1:
+            #    frappe.throw(
+            #        f"Delivery Note {dn.name} 已提交，不能移除关联的 Sales Invoice {self.name}"
+            #    )
             dn.custom_details = [
                 r for r in dn.custom_details
                 if r.sales_invoice != self.name
