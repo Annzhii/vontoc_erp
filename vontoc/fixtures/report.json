@@ -3,9 +3,752 @@
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-06-27 19:27:45.200503",
+  "module": "Helpdesk",
+  "name": "Support Hour Distribution",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "HD Ticket",
+  "reference_report": null,
+  "report_name": "Support Hour Distribution",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Support Team"
+   },
+   {
+    "role": "System Manager"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": "",
+  "modified": "2021-10-21 14:31:29.437910",
+  "module": "Helpdesk",
+  "name": "First Response Time for Tickets",
+  "prepared_report": 0,
+  "query": "select date(creation) as creation_date, avg(mins_to_first_response) from tabTicket where creation > '2016-05-01' group by date(creation) order by creation_date;",
+  "ref_doctype": "HD Ticket",
+  "reference_report": null,
+  "report_name": "First Response Time for Tickets",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Support Team"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 1,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2021-10-21 14:31:29.591583",
+  "module": "Helpdesk",
+  "name": "Ticket Analytics",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "HD Ticket",
+  "reference_report": null,
+  "report_name": "Ticket Analytics",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Support Team"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2022-11-21 13:02:56.691256",
+  "module": "Helpdesk",
+  "name": "Ticket Summary",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "HD Ticket",
+  "reference_report": null,
+  "report_name": "Ticket Summary",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Support Team"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2024-09-11 22:31:05.837918",
+  "module": "Helpdesk",
+  "name": "Ticket-Search Analysis",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "HD Ticket",
+  "reference_report": null,
+  "report_name": "Ticket-Search Analysis",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "System Manager"
+   },
+   {
+    "role": "Agent"
+   },
+   {
+    "role": "Support Team"
+   },
+   {
+    "role": "Supported Site User"
+   },
+   {
+    "role": "External Agent"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Finds where a batch's balance in a warehouse went below zero, with the qty before and after and the document that caused it.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": "https://docs.frappe.io/erpnext/stock/reports/negative-batch-report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "",
+  "letter_head": null,
+  "modified": "2026-12-25 22:21:00.567512",
+  "module": "Stock",
+  "name": "Negative Batch Report",
+  "prepared_report": 1,
+  "query": null,
+  "ref_doctype": "Serial and Batch Bundle",
+  "reference_report": null,
+  "report_name": "Negative Batch Report",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "System Manager"
+   },
+   {
+    "role": "Purchase User"
+   },
+   {
+    "role": "Purchase Manager"
+   },
+   {
+    "role": "Stock User"
+   },
+   {
+    "role": "Stock Manager"
+   },
+   {
+    "role": "Delivery User"
+   },
+   {
+    "role": "Delivery Manager"
+   },
+   {
+    "role": "Manufacturing User"
+   },
+   {
+    "role": "Manufacturing Manager"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Stock check for one BOM: each component's qty per unit and available stock, and the most finished goods that stock can make. Given a qty to make, adds shortfall and last purchase rate.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": "https://docs.frappe.io/erpnext/bom-stock-analysis",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Manufacturing",
+  "name": "BOM Stock Analysis",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "BOM",
+  "reference_report": null,
+  "report_name": "BOM Stock Analysis",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Manufacturing Manager"
+   },
+   {
+    "role": "Manufacturing User"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Where an item is used: as BOM component, output or secondary item, in Product Bundles, subcontracting BOMs, as a variant and as an alternative item.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": "https://docs.frappe.io/erpnext/item-where-used-report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Stock",
+  "name": "Item Where Used",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Item",
+  "reference_report": null,
+  "report_name": "Item Where Used",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Stock User"
+   },
+   {
+    "role": "Stock Manager"
+   },
+   {
+    "role": "Manufacturing User"
+   },
+   {
+    "role": "Manufacturing Manager"
+   },
+   {
+    "role": "Item Manager"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Accounts Payable Summary across several companies at once: each supplier's ageing per company, with a total per supplier.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Accounts",
+  "name": "Consolidated Accounts Payable Summary",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Purchase Invoice",
+  "reference_report": null,
+  "report_name": "Consolidated Accounts Payable Summary",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Accounts User"
+   },
+   {
+    "role": "Purchase User"
+   },
+   {
+    "role": "Accounts Manager"
+   },
+   {
+    "role": "Auditor"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Accounts Receivable Summary across several companies at once: each customer's ageing per company, with a total per customer.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Accounts",
+  "name": "Consolidated Accounts Receivable Summary",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Sales Invoice",
+  "reference_report": null,
+  "report_name": "Consolidated Accounts Receivable Summary",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Accounts Manager"
+   },
+   {
+    "role": "Accounts User"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 1,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Accounts Receivable across several companies at once, one row per invoice with the company shown, grouped by customer or company.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Accounts",
+  "name": "Consolidated Accounts Receivable",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Sales Invoice",
+  "reference_report": null,
+  "report_name": "Consolidated Accounts Receivable",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Accounts Manager"
+   },
+   {
+    "role": "Accounts User"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 1,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Accounts Payable across several companies at once, one row per invoice with the company shown, grouped by supplier or company.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Accounts",
+  "name": "Consolidated Accounts Payable",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Purchase Invoice",
+  "reference_report": null,
+  "report_name": "Consolidated Accounts Payable",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Accounts User"
+   },
+   {
+    "role": "Purchase User"
+   },
+   {
+    "role": "Accounts Manager"
+   },
+   {
+    "role": "Auditor"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Finished goods on open Subcontracting Inward Orders (jobs done for customers) still to be delivered back, with ordered, produced, delivered and pending qty.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "",
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Subcontracting",
+  "name": "Subcontracted Items To Be Delivered",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Subcontracting Inward Order",
+  "reference_report": null,
+  "report_name": "Subcontracted Items To Be Delivered",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Stock User"
+   },
+   {
+    "role": "Sales Manager"
+   },
+   {
+    "role": "Sales User"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Customer-provided raw materials still to be received against open Subcontracting Inward Orders: required, received, returned, process loss and pending qty.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "",
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Subcontracting",
+  "name": "Subcontracted Raw Materials To Be Received",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Subcontracting Inward Order",
+  "reference_report": null,
+  "report_name": "Subcontracted Raw Materials To Be Received",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Stock User"
+   },
+   {
+    "role": "Sales Manager"
+   },
+   {
+    "role": "Sales User"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Subcontracting Inward Orders with each finished good's ordered, produced, delivered and returned qty, and each customer-provided raw material's required, received, consumed and returned qty.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "",
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Subcontracting",
+  "name": "Subcontracting Inward Order Summary",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Subcontracting Inward Order",
+  "reference_report": null,
+  "report_name": "Subcontracting Inward Order Summary",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Stock User"
+   },
+   {
+    "role": "Sales Manager"
+   },
+   {
+    "role": "Sales User"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Replays the stock ledger to recompute expected qty, valuation rate and value per entry and shows differences, fixable by repost or Adjustment Entry.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Stock",
+  "name": "Stock Valuation Comparison",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Stock Ledger Entry",
+  "reference_report": null,
+  "report_name": "Stock Valuation Comparison",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Stock Manager"
+   },
+   {
+    "role": "Accounts Manager"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Finds stock ledger entries still active although their voucher is cancelled, and lets you cancel them and repost.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "{}",
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Stock",
+  "name": "Stock Ledger Entries of Cancelled Vouchers",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Stock Ledger Entry",
+  "reference_report": null,
+  "report_name": "Stock Ledger Entries of Cancelled Vouchers",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Stock Manager"
+   },
+   {
+    "role": "System Manager"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Every voucher posted in a date range in date order, one line per voucher with its main party or account and amount, optionally with each ledger leg.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Accounts",
+  "name": "Day Book",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "GL Entry",
+  "reference_report": null,
+  "report_name": "Day Book",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Accounts User"
+   },
+   {
+    "role": "Accounts Manager"
+   },
+   {
+    "role": "Auditor"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -29,15 +772,21 @@
     "role": "WhatsApp Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -73,15 +822,21 @@
     "role": "Employee Self Service"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -102,15 +857,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -140,15 +901,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -193,15 +960,21 @@
     "role": "Manufacturing Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -240,15 +1013,21 @@
     "role": "Stock Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -275,15 +1054,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -310,15 +1095,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -339,15 +1130,21 @@
     "role": "Item Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -377,47 +1174,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
-  "filters": [],
-  "is_standard": "Yes",
-  "javascript": null,
-  "json": null,
-  "letter_head": null,
-  "modified": "2017-06-23 04:46:43.209008",
-  "module": "Manufacturing",
-  "name": "BOM Stock Report",
-  "prepared_report": 0,
-  "query": "SELECT \n\tbom_item.item_code as \"Item:Link/Item:200\",\n\tbom_item.description as \"Description:Data:300\",\n\tbom_item.qty as \"Required Qty:Float:100\",\n\tledger.actual_qty  as \"In Stock Qty:Float:100\",\n\tFLOOR(ledger.actual_qty /bom_item.qty) as \"Enough Parts to Build:Int:100\"\nFROM\n\t`tabBOM Item` AS bom_item \n\tLEFT JOIN `tabBin` AS ledger\t\n\t\tON bom_item.item_code = ledger.item_code  \n\t\tAND ledger.warehouse = %(warehouse)s\nWHERE\n\tbom_item.parent=%(bom)s\n\nGROUP BY bom_item.item_code",
-  "ref_doctype": "BOM",
-  "reference_report": null,
-  "report_name": "BOM Stock Report",
-  "report_script": null,
-  "report_type": "Script Report",
-  "roles": [
-   {
-    "role": "Manufacturing Manager"
-   },
-   {
-    "role": "Manufacturing User"
-   }
-  ],
-  "timeout": 0
- },
- {
-  "add_total_row": 0,
-  "add_translate_data": 0,
-  "columns": [],
-  "disabled": 0,
-  "docstatus": 0,
-  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -441,15 +1212,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -476,15 +1253,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -511,15 +1294,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -546,15 +1335,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -584,47 +1379,21 @@
     "role": "Stock Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
-  "filters": [],
-  "is_standard": "Yes",
-  "javascript": null,
-  "json": null,
-  "letter_head": null,
-  "modified": "2017-07-13 17:14:40.408706",
-  "module": "Support",
-  "name": "Support Hour Distribution",
-  "prepared_report": 0,
-  "query": null,
-  "ref_doctype": "Issue",
-  "reference_report": null,
-  "report_name": "Support Hour Distribution",
-  "report_script": null,
-  "report_type": "Script Report",
-  "roles": [
-   {
-    "role": "Support Team"
-   },
-   {
-    "role": "System Manager"
-   }
-  ],
-  "timeout": 0
- },
- {
-  "add_total_row": 0,
-  "add_translate_data": 0,
-  "columns": [],
-  "disabled": 0,
-  "docstatus": 0,
-  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -645,15 +1414,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -677,15 +1452,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -727,15 +1508,21 @@
     "role": "Item Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -777,15 +1564,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -809,15 +1602,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -838,15 +1637,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -876,15 +1681,21 @@
     "role": "Sales User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -911,15 +1722,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -952,47 +1769,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
-  "filters": [],
-  "is_standard": "Yes",
-  "javascript": null,
-  "json": null,
-  "letter_head": null,
-  "modified": "2018-06-18 13:33:18.103220",
-  "module": "Manufacturing",
-  "name": "BOM Stock Calculated",
-  "prepared_report": 0,
-  "query": null,
-  "ref_doctype": "BOM",
-  "reference_report": null,
-  "report_name": "BOM Stock Calculated",
-  "report_script": null,
-  "report_type": "Script Report",
-  "roles": [
-   {
-    "role": "Manufacturing Manager"
-   },
-   {
-    "role": "Manufacturing User"
-   }
-  ],
-  "timeout": 0
- },
- {
-  "add_total_row": 0,
-  "add_translate_data": 0,
-  "columns": [],
-  "disabled": 0,
-  "docstatus": 0,
-  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1019,15 +1810,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1057,15 +1854,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1095,15 +1898,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1133,15 +1942,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1171,15 +1986,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1203,15 +2024,21 @@
     "role": "Sales User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1235,15 +2062,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1267,15 +2100,21 @@
     "role": "Maintenance User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1305,15 +2144,21 @@
     "role": "Sales Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1337,15 +2182,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1375,15 +2226,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1407,15 +2264,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1439,15 +2302,21 @@
     "role": "Quality Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1480,15 +2349,21 @@
     "role": "Sales User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1515,15 +2390,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1547,15 +2428,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1579,15 +2466,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1611,15 +2504,21 @@
     "role": "Sales Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1636,15 +2535,21 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 1,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1661,15 +2566,21 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1696,15 +2607,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1725,15 +2642,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1757,15 +2680,21 @@
     "role": "Maintenance User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1798,15 +2727,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1839,15 +2774,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1880,15 +2821,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1921,15 +2868,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1953,15 +2906,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -1988,15 +2947,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2023,15 +2988,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2058,15 +3029,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2090,15 +3067,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2137,15 +3120,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2178,15 +3167,21 @@
     "role": "Maintenance User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2219,15 +3214,21 @@
     "role": "Maintenance User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2251,15 +3252,21 @@
     "role": "Quality Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2283,15 +3290,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2315,15 +3328,21 @@
     "role": "Sales Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2347,15 +3366,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2382,15 +3407,21 @@
     "role": "Manufacturing Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2414,15 +3445,21 @@
     "role": "Website Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2449,15 +3486,21 @@
     "role": "Manufacturing Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2487,15 +3530,21 @@
     "role": "Stock Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2522,15 +3571,21 @@
     "role": "Manufacturing Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2557,15 +3612,21 @@
     "role": "Stock Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2595,15 +3656,21 @@
     "role": "Supplier"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2627,15 +3694,21 @@
     "role": "Projects Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2671,15 +3744,21 @@
     "role": "Sales User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2712,15 +3791,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2750,15 +3835,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2782,15 +3873,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2814,15 +3911,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2843,15 +3946,21 @@
     "role": "Support Team"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2875,15 +3984,21 @@
     "role": "Sales Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2900,15 +4015,21 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2932,15 +4053,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2961,15 +4088,21 @@
     "role": "Support Team"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -2990,15 +4123,21 @@
     "role": "Support Team"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3019,15 +4158,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3054,15 +4199,21 @@
     "role": "Manufacturing Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3086,15 +4237,21 @@
     "role": "Projects Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3127,15 +4284,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3152,15 +4315,21 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3187,15 +4356,21 @@
     "role": "Sales User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3222,15 +4397,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3260,15 +4441,21 @@
     "role": "Stock Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3295,15 +4482,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3330,15 +4523,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3362,15 +4561,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3394,15 +4599,21 @@
     "role": "Sales Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3419,15 +4630,21 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3451,15 +4668,21 @@
     "role": "Sales Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3480,15 +4703,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3512,15 +4741,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3547,15 +4782,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3576,15 +4817,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3617,15 +4864,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3646,15 +4899,21 @@
     "role": "Administrator"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3681,15 +4940,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3710,15 +4975,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3742,15 +5013,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3771,15 +5048,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3806,15 +5089,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3847,15 +5136,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3888,15 +5183,21 @@
     "role": "Maintenance User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3923,15 +5224,21 @@
     "role": "Quality Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3958,15 +5265,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -3987,15 +5300,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4012,15 +5331,21 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4044,15 +5369,21 @@
     "role": "Sales Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4076,15 +5407,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4108,15 +5445,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4133,15 +5476,21 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4162,15 +5511,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4218,15 +5573,21 @@
     "role": "Maintenance User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4250,15 +5611,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4275,15 +5642,21 @@
   "report_script": null,
   "report_type": "Query Report",
   "roles": [],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4313,15 +5686,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4348,15 +5727,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4383,15 +5768,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4418,15 +5809,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4465,15 +5862,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4497,15 +5900,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4529,15 +5938,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4567,15 +5982,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4596,15 +6017,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4628,15 +6055,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4663,15 +6096,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4698,15 +6137,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4739,15 +6184,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4768,15 +6219,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4806,15 +6263,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4844,15 +6307,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4879,15 +6348,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4911,15 +6386,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4949,15 +6430,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -4984,15 +6471,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5019,15 +6512,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5048,15 +6547,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5080,15 +6585,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5112,15 +6623,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5150,15 +6667,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5182,15 +6705,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5220,15 +6749,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5255,15 +6790,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5290,15 +6831,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5331,15 +6878,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5363,15 +6916,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5395,15 +6954,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5433,15 +6998,21 @@
     "role": "Stock Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5465,15 +7036,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5506,15 +7083,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5538,15 +7121,21 @@
     "role": "Projects Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5570,15 +7159,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5602,15 +7197,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5640,15 +7241,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5690,15 +7297,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5728,15 +7341,21 @@
     "role": "Maintenance User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5766,15 +7385,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5807,15 +7432,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5839,15 +7470,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5874,15 +7511,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5912,15 +7555,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5950,15 +7599,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -5991,15 +7646,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6026,15 +7687,21 @@
     "role": "Sales User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6058,15 +7725,21 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6096,15 +7769,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6134,15 +7813,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6166,15 +7851,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6198,15 +7889,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6230,15 +7927,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6265,15 +7968,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6303,15 +8012,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6335,15 +8050,21 @@
     "role": "Purchase Master Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6370,15 +8091,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6417,47 +8144,21 @@
     "role": "Accounts Manager"
    }
   ],
-  "timeout": 0
- },
- {
-  "add_total_row": 1,
-  "add_translate_data": 0,
-  "columns": [],
-  "disabled": 0,
-  "docstatus": 0,
-  "doctype": "Report",
-  "filters": [],
-  "is_standard": "Yes",
-  "javascript": null,
-  "json": null,
-  "letter_head": null,
-  "modified": "2017-02-24 20:13:38.914651",
-  "module": "Stock",
-  "name": "Supplier-Wise Sales Analytics",
-  "prepared_report": 0,
-  "query": null,
-  "ref_doctype": "Stock Ledger Entry",
-  "reference_report": null,
-  "report_name": "Supplier-Wise Sales Analytics",
-  "report_script": null,
-  "report_type": "Script Report",
-  "roles": [
-   {
-    "role": "Stock User"
-   },
-   {
-    "role": "Accounts Manager"
-   }
-  ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6481,15 +8182,21 @@
     "role": "Accounts Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6516,15 +8223,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6566,15 +8279,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6616,15 +8335,21 @@
     "role": "Manufacturing User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6645,15 +8370,21 @@
     "role": "System Manager"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6680,15 +8411,21 @@
     "role": "Stock User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6715,15 +8452,21 @@
     "role": "Auditor"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6750,15 +8493,21 @@
     "role": "Purchase User"
    }
   ],
+  "snapshot_report": 0,
   "timeout": 0
  },
  {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
+  "default_print_format": null,
+  "description": null,
+  "disable_prepared_report_automation": 0,
   "disabled": 0,
   "docstatus": 0,
   "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
@@ -6779,6 +8528,45 @@
     "role": "Accounts User"
    }
   ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 1,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "description": "Qty and value of each item consumed by stock issues and manufacturing and delivered to customers in a period, with the suppliers it was bought from.",
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-12-09 12:00:00",
+  "module": "Stock",
+  "name": "Item Wise Consumption",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Stock Ledger Entry",
+  "reference_report": null,
+  "report_name": "Item Wise Consumption",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "role": "Stock User"
+   },
+   {
+    "role": "Accounts Manager"
+   }
+  ],
+  "snapshot_report": 0,
   "timeout": 0
  }
 ]

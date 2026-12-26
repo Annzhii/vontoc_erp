@@ -2,7 +2,7 @@ import frappe
 from vontoc.utils.process_engine import process_flow_engine
 from vontoc.utils.processflow import get_process_flow_trace_id_by_reference
 from vontoc.utils.utils import is_source_fully_generated, get_suppliers_warehouse_name, if_full_received
-from frappe.workflow.doctype.workflow_action.workflow_action import apply_workflow
+from frappe.model.workflow import apply_workflow
 from erpnext.buying.doctype.purchase_order.purchase_order import make_purchase_receipt
 
 @frappe.whitelist()
